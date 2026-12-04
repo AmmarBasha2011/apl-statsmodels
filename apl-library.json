@@ -1,0 +1,20 @@
+{
+  "name": "statsmodels",
+  "package": "statsmodels",
+  "version": "1.0.0",
+  "title": "مكتبة statsmodels — النمذجة الإحصائية والاقتصاد القياسي للغة APL",
+  "description": "النمذجة الإحصائية والاقتصاد القياسي. كلمات عربية للغة APL تلف حزمة statsmodels.",
+  "entry": "statsmodels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "statsmodels"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "statsmodels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-statsmodels"
+}
